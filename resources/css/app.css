@@ -7,3 +7,288 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f8fafc;
+    color: #1f2937;
+}
+
+.app-header {
+    background: #15193a;
+    color: #fff;
+}
+
+.app-header-inner {
+    height: 78px;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.app-header nav {
+    margin-left: auto;
+    display: flex;
+    align-self: stretch;
+}
+
+.app-header nav a {
+    min-width: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.app-header nav a[aria-current="page"] {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.app-main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 46px 28px;
+}
+
+.loans-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.loans-heading h1 {
+    margin: 0;
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.loans-heading p {
+    margin: 8px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.filter select {
+    width: 120px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    background: #fff;
+    padding: 7px 8px;
+    font-size: 13px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #edf0f3;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.table-wrap th,
+.table-wrap td {
+    height: 58px;
+    padding: 10px 14px;
+    border-bottom: 1px dashed #cbd5e1;
+    text-align: left;
+}
+
+.table-wrap thead th {
+    height: 44px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 12px;
+}
+
+.table-wrap tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table-wrap th:nth-child(1),
+.table-wrap td:nth-child(1) {
+    width: 70px;
+}
+
+.table-wrap th:nth-child(5),
+.table-wrap td:nth-child(5),
+.table-wrap th:nth-child(6),
+.table-wrap td:nth-child(6) {
+    text-align: right;
+}
+
+.table-wrap .action {
+    width: 50px;
+    text-align: right;
+}
+
+.action a {
+    color: #334155;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.empty {
+    text-align: center !important;
+    color: #64748b;
+}
+
+.loans-page nav {
+    margin-top: 20px;
+}
+
+.details-page h1 {
+    margin: 18px 0 24px;
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.back-link {
+    color: #475569;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 38%) minmax(0, 62%);
+    gap: 24px;
+}
+
+.details-card {
+    min-width: 0;
+    border: 1px solid #edf0f3;
+    border-radius: 10px;
+    background: #fff;
+    padding: 24px;
+}
+
+.details-card h2 {
+    margin: 0 0 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 20px;
+}
+
+.details-list {
+    margin: 0;
+}
+
+.details-list div {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    padding: 9px 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.details-list div:last-child {
+    border-bottom: 0;
+}
+
+.details-list dt {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.details-list dd {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.loans-detail-table table th,
+.loans-detail-table table td {
+    height: 52px;
+}
+
+.loan-status {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.loan-status.active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.loan-status.completed {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+@media (max-width: 640px) {
+    .app-header-inner {
+        height: 64px;
+        padding: 0 16px;
+    }
+
+    .app-main {
+        padding: 32px 16px;
+    }
+
+    .loans-heading {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .loans-heading h1 {
+        font-size: 30px;
+    }
+
+    .filter {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .table-wrap table {
+        min-width: 760px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-card {
+        padding: 18px;
+    }
+
+    .details-list div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
